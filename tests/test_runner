@@ -1,0 +1,6 @@
+#!/bin/sh
+# Test runner for zero-copy-userspace-packet-filter
+
+cmake -H. -B_build
+
+cmake --build _build --target test
